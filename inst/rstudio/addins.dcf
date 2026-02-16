@@ -1,0 +1,4 @@
+Name: Export requirements.txt
+Description: Exportiert requirements.txt in den installer-Ordner
+Binding: export_requirements_addin
+Interactive: true

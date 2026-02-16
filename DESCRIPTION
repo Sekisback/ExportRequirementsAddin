@@ -1,0 +1,11 @@
+Package: ExportRequirements
+Type: Package
+Title: Export Requirements
+Version: 0.1.0
+Authors@R: person("Sek", "Back", email = "sekisback1@gmail.com", role = c("aut", "cre"))
+Maintainer: Sek Back <sekisback1@gmail.com>
+Description: Exportiert geladene Pakete (sessionInfo()$otherPkgs) nach requirements.txt.
+License: MIT
+Encoding: UTF-8
+Imports: rstudioapi
+RoxygenNote: 7.3.3
