@@ -1,4 +1,4 @@
 Name: Export requirements.txt
-Description: Exportiert requirements.txt in den installer-Ordner
+Description: Exportiert requirements.txt in den installer-Ordner R-Version 4.5.2
 Binding: export_requirements_addin
 Interactive: true
